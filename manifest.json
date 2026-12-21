@@ -1,12 +1,12 @@
 {
-  "catalog_version": 19,
+  "catalog_version": 20,
   "schema_version": 1,
-  "url": "https://github.com/Tegarde/MTGProject/releases/download/catalog-v19/catalog-v19.sqlite.gz",
-  "compressed_size": 26796536,
-  "sha256": "1fb5903f901b96139f43d22e5139fe3b53e150b78a56c24077ae7fb9bbac3fb5",
-  "built_at": "2026-12-14T20:59:40Z",
-  "scryfall_bulk_updated_at": "2026-12-14T10:06:26.010+00:00",
-  "card_count": 39412,
-  "printing_count": 120287,
+  "url": "https://github.com/Tegarde/MTGProject/releases/download/catalog-v20/catalog-v20.sqlite.gz",
+  "compressed_size": 24807683,
+  "sha256": "d580ffe3123904bdfed39241ba82cbf0614108b477192976caa5503acf470903",
+  "built_at": "2026-12-21T11:54:56Z",
+  "scryfall_bulk_updated_at": "2026-12-21T10:06:34.592+00:00",
+  "card_count": 39415,
+  "printing_count": 120314,
   "set_count": 1070
 }
